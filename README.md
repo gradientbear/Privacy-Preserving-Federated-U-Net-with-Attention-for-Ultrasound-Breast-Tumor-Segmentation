@@ -1,9 +1,10 @@
-# [A Novel Approach to Breast Cancer Segmentation Using U-Net Model with Attention Mechanisms and FedProx](https://doi.org/10.1007/978-3-031-48593-0_23)
+# A Novel Approach to Breast Cancer Segmentation Using Attention-Enhanced U-Net and FedProx  
 
 ---
 
-## Overview
-This repository implements a **novel method for breast cancer segmentation** leveraging **Federated Learning** with the **FedProx algorithm** and a **U-Net model enhanced with attention mechanisms**. This study addresses the critical challenge of training on **non-IID distributed medical datasets** while preserving patient privacy. The proposed framework demonstrates high segmentation accuracy on **Ultrasound Breast Cancer Imaging** datasets.
+## Project Overview
+
+This repository presents a novel framework for **breast cancer segmentation** that combines **federated learning** via the **FedProx algorithm** with a **U-Net architecture enhanced by attention mechanisms**. This approach effectively addresses the challenges posed by **non-IID distributed medical datasets** while preserving patient privacy. The framework achieves high segmentation accuracy on **Ultrasound Breast Cancer Imaging** datasets.
 
 ---
 
@@ -23,25 +24,26 @@ This repository implements a **novel method for breast cancer segmentation** lev
 ---
 
 ## Results
-The proposed framework achieves outstanding performance on the **Ultrasound Breast Cancer Imaging Dataset**:
 
-| Metric        | Value  |
-|---------------|--------|
-| **Accuracy**  | 96%    |
-| **Dice Score**| 0.93   |
-| **IoU**       | 0.89   |
+Performance on the Ultrasound Breast Cancer Imaging dataset:
 
-These results demonstrate the model's ability to accurately segment tumor regions while preserving privacy.
+| Metric         | Score  |
+|----------------|--------|
+| Accuracy       | 96%    |
+| Dice Score     | 0.93   |
+| Intersection over Union (IoU) | 0.89   |
+
+These results highlight the model’s capability to accurately segment tumor regions while ensuring privacy preservation.
 
 ---
 
 ## Prerequisites
 
-### Requirements
-- **Python 3.8 or higher**
-- **TensorFlow/Keras (2.x or later)**
+- Python 3.8 or higher  
+- TensorFlow/Keras (version 2.x or above)  
 
-To install all dependencies, run:
+Install dependencies with:
+
 ```bash
 pip install -r requirements.txt
 ```
@@ -66,50 +68,15 @@ python evaluate.py
 
 ## Dataset
 - The dataset used in this study consists of **Ultrasound Breast Cancer Imaging Data**.
-- For access, please contact [egad@uwo.ca](mailto:egad@uwo.ca).
 
 ---
 
 ## Key Features
 
-### Federated Learning with FedProx
-- The **FedProx algorithm** effectively trains models on **non-IID datasets**, which is common in medical imaging, while addressing issues like data heterogeneity.
-- This method enables distributed learning across multiple institutions while preserving privacy.
+- **Federated Learning with FedProx**: Robust training on heterogeneous, non-IID datasets typical in medical imaging, enabling collaborative learning across institutions without data sharing.
 
-### Attention-Based U-Net
-- **Attention mechanisms** enhance the U-Net model by prioritizing informative regions, ensuring better segmentation, especially for irregular tumor shapes.
+- **Attention-Enhanced U-Net**: Improves focus on critical tumor regions for more precise segmentation, especially for irregular shapes.
 
-### Privacy Preservation
-- Federated Learning ensures that no raw medical data is shared between institutions, meeting stringent privacy requirements.
-
----
-
-## References
-If you use this work in your research, please cite:
-```plaintext
-@InProceedings{10.1007/978-3-031-48593-0_23,
-author="Gad, Eyad
-and Abou Khatwa, Mustafa
-and A. Elattar, Mustafa
-and Selim, Sahar",
-editor="Waiter, Gordon
-and Lambrou, Tryphon
-and Leontidis, Georgios
-and Oren, Nir
-and Morris, Teresa
-and Gordon, Sharon",
-title="A Novel Approach to Breast Cancer Segmentation Using U-Net Model with Attention Mechanisms and FedProx",
-booktitle="Medical Image Understanding and Analysis",
-year="2024",
-publisher="Springer Nature Switzerland",
-address="Cham",
-pages="310--324"
-}
-```
-
----
-
-## Contact
-For questions, dataset access, or additional details, feel free to contact me, [egad@uwo.ca](mailto:egad@uwo.ca).
+- **Privacy Preservation**: Ensures sensitive patient data remains local to institutions, complying with privacy regulations.
 
 ---
